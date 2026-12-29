@@ -1,0 +1,26 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ass1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amansoni0052/3RD-SEM-EXP-Assessment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/amansoni0052/3RD-SEM-EXP-Assessment/issues"
+  },
+  "homepage": "https://github.com/amansoni0052/3RD-SEM-EXP-Assessment#readme",
+  "dependencies": {
+    "express": "^4.22.3",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.12.0",
+    "mongodb": "^8.0.0"
+  }
+}
