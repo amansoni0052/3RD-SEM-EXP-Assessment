@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Task Manager
 
 A beginner-friendly full-stack task management application for students. Users can add tasks, view saved tasks, mark tasks as completed, and delete tasks.
@@ -122,3 +123,6 @@ Replace `YOUR_USERNAME` with your GitHub username. If the remote is already conf
 ## Conclusion
 
 The Student Task Manager demonstrates Express.js server development, MongoDB database connectivity, REST API implementation, and GitHub version control.
+=======
+# 3RD-SEM-EXP
+>>>>>>> 495b432c146dcef98a1262820e9f4c171c2ea05d

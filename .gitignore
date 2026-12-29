@@ -1,6 +1,10 @@
 node_modules/
 .env
+<<<<<<< HEAD
 .env.*
 !.env.example
 npm-debug.log*
+=======
+*.log
+>>>>>>> 495b432c146dcef98a1262820e9f4c171c2ea05d
 .DS_Store
